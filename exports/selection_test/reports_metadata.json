@@ -1,0 +1,23 @@
+[
+  {
+    "columns": [
+      "STATUS"
+    ],
+    "description": "Ueberprueft, ob das Kreditlimit groesser als 0 ist",
+    "descriptionTranslations": {},
+    "displayName": "(GenAIzer) Pruefung des Kreditlimits",
+    "displayNameTranslations": {},
+    "internalName": "pruefung_des_kreditlimits",
+    "querySyntax": "SELECT CASE WHEN (customer_credit_limit_o_c <= 0) THEN 'check' ELSE 'ok' END AS STATUS FROM $schema.$table",
+    "reportCategories": [
+      "Rule",
+      "Customer",
+      "Finance"
+    ],
+    "id": "04a26009-8ea8-4991-beea-23e05674a688",
+    "projectId": "00000000-0000-0000-0000-000000000002",
+    "tenant": "gmt",
+    "isCustom": true,
+    "metadataClassificationInternalName": ""
+  }
+]

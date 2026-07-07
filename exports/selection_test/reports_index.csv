@@ -1,0 +1,2 @@
+﻿nr;displayName;internalName;id;description;reportCategories;columns;hasQuerySyntax;sqlFile;dataFile;rows;columnsCount;dataExportError
+1;(GenAIzer) Pruefung des Kreditlimits;pruefung_des_kreditlimits;04a26009-8ea8-4991-beea-23e05674a688;Ueberprueft, ob das Kreditlimit groesser als 0 ist;Rule|Customer|Finance;STATUS;True;;;;;
